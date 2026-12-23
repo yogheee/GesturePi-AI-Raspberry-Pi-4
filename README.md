@@ -136,9 +136,9 @@ The confidence score represents an individual demonstration, not the overall mod
 
 ## 👥 Project Contributors
 
+- Yogesh C L
 - Sanjana M
 - Shreya B
-- Yogesh C L
 - Umesh Lamani
 
 **Project Guide:** Dr. Mahantesh P Mattada  
